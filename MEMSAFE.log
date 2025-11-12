@@ -1,0 +1,6 @@
+MEMSAFE: NULL pointer access at line 27 in file main.c
+MEMSAFE: Out-of-bounds access at line 33 in file main.c
+MEMSAFE: Use after free at line 42 in file main.c
+MEMSAFE: Double free at line 48 in file main.c
+MEMSAFE: Out-of-bounds access at line 82 in file main.c
+MEMSAFE: Use after free at line 91 in file main.c
